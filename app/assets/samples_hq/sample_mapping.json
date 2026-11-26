@@ -1,0 +1,322 @@
+{
+  "samples": {
+    "36": "assets/samples_hq/note_36.ogg",
+    "37": "assets/samples_hq/note_37.ogg",
+    "38": "assets/samples_hq/note_38.ogg",
+    "39": "assets/samples_hq/note_39.ogg",
+    "40": "assets/samples_hq/note_40.ogg",
+    "41": "assets/samples_hq/note_41.ogg",
+    "42": "assets/samples_hq/note_42.ogg",
+    "43": "assets/samples_hq/note_43.ogg",
+    "44": "assets/samples_hq/note_44.ogg",
+    "45": "assets/samples_hq/note_45.ogg",
+    "46": "assets/samples_hq/note_46.ogg",
+    "47": "assets/samples_hq/note_47.ogg",
+    "48": "assets/samples_hq/note_48.ogg",
+    "49": "assets/samples_hq/note_49.ogg",
+    "50": "assets/samples_hq/note_50.ogg",
+    "51": "assets/samples_hq/note_51.ogg",
+    "52": "assets/samples_hq/note_52.ogg",
+    "53": "assets/samples_hq/note_53.ogg",
+    "54": "assets/samples_hq/note_54.ogg",
+    "55": "assets/samples_hq/note_55.ogg",
+    "56": "assets/samples_hq/note_56.ogg",
+    "57": "assets/samples_hq/note_57.ogg",
+    "58": "assets/samples_hq/note_58.ogg",
+    "59": "assets/samples_hq/note_59.ogg",
+    "60": "assets/samples_hq/note_60.ogg",
+    "61": "assets/samples_hq/note_61.ogg",
+    "62": "assets/samples_hq/note_62.ogg",
+    "63": "assets/samples_hq/note_63.ogg",
+    "64": "assets/samples_hq/note_64.ogg",
+    "65": "assets/samples_hq/note_65.ogg",
+    "66": "assets/samples_hq/note_66.ogg",
+    "67": "assets/samples_hq/note_67.ogg",
+    "68": "assets/samples_hq/note_68.ogg",
+    "69": "assets/samples_hq/note_69.ogg",
+    "70": "assets/samples_hq/note_70.ogg",
+    "71": "assets/samples_hq/note_71.ogg",
+    "72": "assets/samples_hq/note_72.ogg",
+    "73": "assets/samples_hq/note_73.ogg",
+    "74": "assets/samples_hq/note_74.ogg"
+  },
+  "notes": [
+    {
+      "midi": 36,
+      "note_name": "C2",
+      "freq": 65.42708270117163,
+      "start": 0.2,
+      "end": 10.65
+    },
+    {
+      "midi": 37,
+      "note_name": "C#2",
+      "freq": 69.38545373749088,
+      "start": 11.100000000000001,
+      "end": 22.175
+    },
+    {
+      "midi": 38,
+      "note_name": "D2",
+      "freq": 73.70742648028195,
+      "start": 22.775000000000002,
+      "end": 31.225
+    },
+    {
+      "midi": 39,
+      "note_name": "D#2",
+      "freq": 78.04341374452525,
+      "start": 31.650000000000002,
+      "end": 39.875
+    },
+    {
+      "midi": 40,
+      "note_name": "E2",
+      "freq": 82.70578781086509,
+      "start": 40.425000000000004,
+      "end": 50.150000000000006
+    },
+    {
+      "midi": 41,
+      "note_name": "F2",
+      "freq": 87.70712823936233,
+      "start": 51.45,
+      "end": 61.675000000000004
+    },
+    {
+      "midi": 42,
+      "note_name": "F#2",
+      "freq": 92.8163558563351,
+      "start": 62.375,
+      "end": 71.125
+    },
+    {
+      "midi": 43,
+      "note_name": "G2",
+      "freq": 98.34388628344664,
+      "start": 71.525,
+      "end": 80.375
+    },
+    {
+      "midi": 44,
+      "note_name": "G#2",
+      "freq": 104.16856429197924,
+      "start": 80.85000000000001,
+      "end": 88.375
+    },
+    {
+      "midi": 45,
+      "note_name": "A2",
+      "freq": 110.55597150927495,
+      "start": 88.65,
+      "end": 99.125
+    },
+    {
+      "midi": 46,
+      "note_name": "A#2",
+      "freq": 117.01247029190299,
+      "start": 99.525,
+      "end": 108.25
+    },
+    {
+      "midi": 47,
+      "note_name": "B2",
+      "freq": 124.08729935507974,
+      "start": 108.47500000000001,
+      "end": 116.17500000000001
+    },
+    {
+      "midi": 48,
+      "note_name": "C3",
+      "freq": 131.217355385434,
+      "start": 116.55000000000001,
+      "end": 128.55
+    },
+    {
+      "midi": 49,
+      "note_name": "C#3",
+      "freq": 138.90069603728335,
+      "start": 128.75,
+      "end": 136.55
+    },
+    {
+      "midi": 50,
+      "note_name": "D3",
+      "freq": 147.4485550905321,
+      "start": 136.82500000000002,
+      "end": 143.975
+    },
+    {
+      "midi": 51,
+      "note_name": "D#3",
+      "freq": 155.90620271753576,
+      "start": 144.25,
+      "end": 152.95000000000002
+    },
+    {
+      "midi": 52,
+      "note_name": "E3",
+      "freq": 165.57647462210875,
+      "start": 153.275,
+      "end": 160.75
+    },
+    {
+      "midi": 53,
+      "note_name": "F3",
+      "freq": 175.23230008258093,
+      "start": 161.07500000000002,
+      "end": 168.9
+    },
+    {
+      "midi": 54,
+      "note_name": "F#3",
+      "freq": 186.78452296456567,
+      "start": 169.07500000000002,
+      "end": 178.97500000000002
+    },
+    {
+      "midi": 55,
+      "note_name": "G3",
+      "freq": 196.75992550451255,
+      "start": 179.175,
+      "end": 189.32500000000002
+    },
+    {
+      "midi": 56,
+      "note_name": "G#3",
+      "freq": 208.34435318248308,
+      "start": 189.45000000000002,
+      "end": 200.0
+    },
+    {
+      "midi": 57,
+      "note_name": "A3",
+      "freq": 221.22289457967074,
+      "start": 200.20000000000002,
+      "end": 209.10000000000002
+    },
+    {
+      "midi": 58,
+      "note_name": "A#3",
+      "freq": 234.04966873877314,
+      "start": 209.275,
+      "end": 219.175
+    },
+    {
+      "midi": 59,
+      "note_name": "B3",
+      "freq": 248.26198447607297,
+      "start": 219.3,
+      "end": 228.15
+    },
+    {
+      "midi": 60,
+      "note_name": "C4",
+      "freq": 262.7919910705753,
+      "start": 228.47500000000002,
+      "end": 239.32500000000002
+    },
+    {
+      "midi": 61,
+      "note_name": "C#4",
+      "freq": 278.27163806247574,
+      "start": 239.5,
+      "end": 249.0
+    },
+    {
+      "midi": 62,
+      "note_name": "D4",
+      "freq": 295.08884260812795,
+      "start": 249.175,
+      "end": 259.375
+    },
+    {
+      "midi": 63,
+      "note_name": "D#4",
+      "freq": 312.5317982984377,
+      "start": 259.77500000000003,
+      "end": 269.975
+    },
+    {
+      "midi": 64,
+      "note_name": "E4",
+      "freq": 331.5218082065556,
+      "start": 270.225,
+      "end": 279.825
+    },
+    {
+      "midi": 65,
+      "note_name": "F4",
+      "freq": 350.5083863819726,
+      "start": 280.0,
+      "end": 291.25
+    },
+    {
+      "midi": 66,
+      "note_name": "F#4",
+      "freq": 370.664195453633,
+      "start": 291.45,
+      "end": 301.425
+    },
+    {
+      "midi": 67,
+      "note_name": "G4",
+      "freq": 393.60866294334573,
+      "start": 301.625,
+      "end": 311.225
+    },
+    {
+      "midi": 68,
+      "note_name": "G#4",
+      "freq": 417.2249583489757,
+      "start": 311.425,
+      "end": 318.45000000000005
+    },
+    {
+      "midi": 69,
+      "note_name": "A4",
+      "freq": 442.5674546804611,
+      "start": 318.725,
+      "end": 328.625
+    },
+    {
+      "midi": 70,
+      "note_name": "A#4",
+      "freq": 468.5006040051693,
+      "start": 328.8,
+      "end": 337.02500000000003
+    },
+    {
+      "midi": 71,
+      "note_name": "B4",
+      "freq": 496.7206926956957,
+      "start": 337.77500000000003,
+      "end": 346.5
+    },
+    {
+      "midi": 72,
+      "note_name": "C5",
+      "freq": 526.5608918937864,
+      "start": 346.675,
+      "end": 354.875
+    },
+    {
+      "midi": 73,
+      "note_name": "C#5",
+      "freq": 556.9953908929474,
+      "start": 355.0,
+      "end": 363.625
+    },
+    {
+      "midi": 74,
+      "note_name": "D5",
+      "freq": 590.8572343998778,
+      "start": 363.82500000000005,
+      "end": 373.475
+    }
+  ],
+  "drones": 3,
+  "total_notes": 39,
+  "min_note": 36,
+  "max_note": 74
+}

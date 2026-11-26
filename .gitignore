@@ -1,0 +1,19 @@
+# Large unbundled raw source audio (>100 MB GitHub limit) & local-only files
+app/330410__donyaquick__harmonium-samples-all-keys-and-drones.wav
+app/assets/samples/
+app/firebase.json
+LICENSE
+
+# Firebase Hosting cache & logs
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+.runtimeconfig.json
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+node_modules/

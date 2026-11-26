@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="teak">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>WebHarmonium Studio — Online Indian Harmonium, Real Tabla &amp; Tanpura</title>
+    <meta name="description" content="Play WebHarmonium Studio, a handcrafted 39-key browser harmonium with real acoustic tabla accompaniment, tuned tanpura drone, 22-shruti Just Intonation, raga explorer, Web MIDI, and lossless WAV export.">
+    <meta name="keywords" content="WebHarmonium Studio, web harmonium studio, online harmonium, virtual indian harmonium, tabla accompaniment, tanpura drone, sargam keyboard, riyaz studio, 22 shruti tuning, online tabla, web harmonium, laptop harmonium">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#140d08">
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="WebHarmonium Studio — Online Indian Harmonium, Tabla &amp; Tanpura">
+    <meta property="og:description" content="Handcrafted browser harmonium studio with acoustic tabla taals, tuned tanpura, raga guide, and lossless WAV recording.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="WebHarmonium Studio — Indian Harmonium &amp; Riyaz Console">
+    <meta name="twitter:description" content="Expressive 39-key harmonium console with real acoustic tabla, tanpura, and stereo WAV recording.">
+
+    <!-- Custom WebHarmonium Studio Vector Crest Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23fbe5a2'/%3E%3Cstop offset='100%25' stop-color='%23a67926'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='%231e1007' stroke='url(%23g)' stroke-width='3'/%3E%3Cpath d='M16 25 C16 14 23 10 32 10 C41 10 48 14 48 25 Z' fill='none' stroke='url(%23g)' stroke-width='2.4'/%3E%3Ccircle cx='32' cy='18' r='2.8' fill='url(%23g)'/%3E%3Crect x='14' y='26' width='36' height='14' rx='2' fill='%23f7f1e0' stroke='%239b742b' stroke-width='1.5'/%3E%3Crect x='19' y='26' width='3.8' height='8' fill='%23181412'/%3E%3Crect x='25.5' y='26' width='3.8' height='8' fill='%23181412'/%3E%3Crect x='34.8' y='26' width='3.8' height='8' fill='%23181412'/%3E%3Crect x='41.2' y='26' width='3.8' height='8' fill='%23181412'/%3E%3Cpath d='M16 45 L24 52 L32 45 L40 52 L48 45' fill='none' stroke='url(%23g)' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "WebHarmonium Studio",
+      "applicationCategory": "MusicApplication",
+      "operatingSystem": "Web Browser",
+      "description": "Virtual Indian harmonium studio featuring multi-reed acoustics, acoustic tabla accompaniment with recording mix control, tuned tanpura drone, 22-shruti tuning, Web MIDI, and WAV export."
+    }
+    </script>
+</head>
+<body>
+    <div class="stage-shell">
+        <!-- Brand Header + Integrated Control Rail -->
+        <header class="console-header">
+            <div class="header-top-row">
+                <div class="brand-lockup">
+                    <!-- Bespoke Harmonium Crest SVG Logo -->
+                    <svg class="brand-logo" viewBox="0 0 64 64" width="46" height="46" role="img" aria-label="WebHarmonium Studio Logo">
+                        <defs>
+                            <linearGradient id="whs-brass" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#fff0bc"/>
+                                <stop offset="48%" stop-color="#d4aa53"/>
+                                <stop offset="100%" stop-color="#7c5619"/>
+                            </linearGradient>
+                            <linearGradient id="whs-wood" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="#3c2010"/>
+                                <stop offset="100%" stop-color="#140904"/>
+                            </linearGradient>
+                        </defs>
+                        <rect x="3" y="3" width="58" height="58" rx="14" fill="url(#whs-wood)" stroke="url(#whs-brass)" stroke-width="2.4"/>
+                        <rect x="7" y="7" width="50" height="50" rx="10" fill="none" stroke="rgba(242,207,124,0.22)" stroke-width="1"/>
+                        <!-- Acoustic Resonance Dome & Finial -->
+                        <path d="M16 25 C16 14 23 10 32 10 C41 10 48 14 48 25" fill="none" stroke="url(#whs-brass)" stroke-width="2"/>
+                        <path d="M22 25 C22 17.5 26 14.5 32 14.5 C38 14.5 42 17.5 42 25" fill="none" stroke="rgba(242,207,124,0.45)" stroke-width="1.2"/>
+                        <circle cx="32" cy="18.5" r="2.6" fill="url(#whs-brass)"/>
+                        <!-- Crimson Felt Edge & Ivory/Ebony Reed Keybed -->
+                        <rect x="13" y="25.5" width="38" height="14" rx="2" fill="#f7f1e1" stroke="#8e6821" stroke-width="1.3"/>
+                        <line x1="14" y1="26.2" x2="50" y2="26.2" stroke="#a61f1f" stroke-width="1.5"/>
+                        <rect x="18.5" y="26.5" width="3.8" height="8" rx="0.6" fill="#171412"/>
+                        <rect x="25.2" y="26.5" width="3.8" height="8" rx="0.6" fill="#171412"/>
+                        <rect x="35" y="26.5" width="3.8" height="8" rx="0.6" fill="#171412"/>
+                        <rect x="41.7" y="26.5" width="3.8" height="8" rx="0.6" fill="#171412"/>
+                        <!-- Symmetrical Bellows Fold -->
+                        <path d="M16 44.5 L24 51.5 L32 44.5 L40 51.5 L48 44.5" fill="none" stroke="url(#whs-brass)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div class="brand-text">
+                        <div class="brand-title-row">
+                            <h1>WebHarmonium</h1>
+                            <span class="edition-tag">STUDIO</span>
+                        </div>
+                        <p class="brand-sub">Indian Harmonium, Real Tabla &amp; Tuned Tanpura</p>
+                    </div>
+                </div>
+
+                <div class="header-actions">
+                    <button id="btn-open-calibration" class="btn brass-outline" type="button" title="Voicing, EQ &amp; Pitch Calibration">
+                        ⚙ Voicing &amp; EQ
+                    </button>
+                    <button id="btn-panic" class="btn small danger-soft" type="button" title="Silence all held notes and demos">
+                        ■ Silence
+                    </button>
+                    <div class="midi-badge" id="midi-badge" title="Web MIDI Controller Status">
+                        <span class="dot"></span> <span id="midi-status-text">MIDI Ready</span>
+                    </div>
+                </div>
+            </div>
+
+            <nav class="param-bar" aria-label="Harmonium Parameters">
+                <div class="param-pill">
+                    <label for="sa-select">Tonic (Sa)</label>
+                    <select id="sa-select">
+                        <option value="48">C (Safed 1)</option>
+                        <option value="49">C# (Kali 1)</option>
+                        <option value="50">D (Safed 2)</option>
+                        <option value="51">D# (Kali 2)</option>
+                        <option value="52">E (Safed 3)</option>
+                        <option value="53">F (Safed 4)</option>
+                        <option value="54">F# (Kali 3)</option>
+                        <option value="55">G (Safed 5)</option>
+                        <option value="56">G# (Kali 4)</option>
+                        <option value="57">A (Safed 6)</option>
+                        <option value="58">A# (Kali 5)</option>
+                        <option value="59">B (Safed 7)</option>
+                    </select>
+                </div>
+
+                <div class="param-pill">
+                    <label for="scale-mode-select">Scale Mode</label>
+                    <select id="scale-mode-select" title="Move Sa to selected key OR use Scale Changer to keep Sa on Safed 1 (E)">
+                        <option value="labels" selected>On-Key (Sa Moves)</option>
+                        <option value="transpose">Scale Changer (Safed 1 = Sa)</option>
+                    </select>
+                </div>
+
+                <div class="param-pill">
+                    <label for="octave-select">Octave</label>
+                    <select id="octave-select">
+                        <option value="-12">Mandra (-1)</option>
+                        <option value="0" selected>Madhya (0)</option>
+                        <option value="12">Taar (+1)</option>
+                    </select>
+                </div>
+
+                <div class="param-pill">
+                    <label for="notation-select">Script</label>
+                    <select id="notation-select">
+                        <option value="sargam" selected>Sargam</option>
+                        <option value="devanagari">Devanagari</option>
+                        <option value="western">Western</option>
+                    </select>
+                </div>
+
+                <div class="param-pill">
+                    <label for="theme-select">Wood</label>
+                    <select id="theme-select">
+                        <option value="teak" selected>Burma Teak</option>
+                        <option value="rosewood">Rosewood</option>
+                        <option value="mahogany">Mahogany</option>
+                    </select>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Handcrafted Wooden Harmonium Instrument -->
+        <main class="harmonium-chassis">
+            <div class="wood-cheek left" aria-hidden="true"></div>
+            <div class="wood-cheek right" aria-hidden="true"></div>
+
+            <!-- Upper Soundboard Fascia: Bellows + Brass Jali Pull-Stops + Inlaid Meter -->
+            <div class="upper-fascia">
+                <!-- Bay 1: Hand-Pumped Leather Bellows -->
+                <section class="bellows-bay" aria-label="Bellows Airflow">
+                    <div class="bay-top-row">
+                        <span class="bay-label">BELLOWS</span>
+                        <div class="rocker-switch" role="group" aria-label="Bellows control mode">
+                            <button id="btn-bellows-auto" class="rocker-btn active" type="button" aria-pressed="true">Auto</button>
+                            <button id="btn-bellows-manual" class="rocker-btn" type="button" aria-pressed="false" title="Pump manually via Spacebar or click-drag">Manual</button>
+                        </div>
+                    </div>
+                    <div class="bellows-frame" id="bellows-visual" title="Click or drag to pump air (or hold Spacebar in Manual mode)">
+                        <div class="bellows-pleats" id="bellows-pleats">
+                            <div class="pleat"></div><div class="pleat"></div><div class="pleat"></div>
+                            <div class="pleat"></div><div class="pleat"></div><div class="pleat"></div>
+                            <div class="pleat"></div><div class="pleat"></div><div class="pleat"></div>
+                        </div>
+                        <div class="bellows-latch" aria-hidden="true"></div>
+                    </div>
+                    <div class="pressure-readout" aria-hidden="true">
+                        <div class="pressure-track">
+                            <div class="bellows-pressure-fill" id="bellows-pressure-fill" style="width: 92%"></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Bay 2: Perforated Brass Jali Soundboard & Pull-Stops -->
+                <section class="jali-bay" aria-label="Reed Stops and Sur Drones">
+                    <div class="jali-lattice" aria-hidden="true"></div>
+                    <div class="jali-content">
+                        <div class="stops-cluster">
+                            <span class="bay-label">REED PULL-STOPS</span>
+                            <div class="knobs-row">
+                                <button class="brass-knob" id="stop-bass" data-stop="bass" type="button" aria-pressed="false" title="Lower Octave Bass Reed (-12)">
+                                    <span class="knob-ferrule"><span class="knob-cap"></span></span>
+                                    <span class="knob-label">Bass</span>
+                                </button>
+                                <button class="brass-knob active" id="stop-male" data-stop="male" type="button" aria-pressed="true" title="Primary Male Reed">
+                                    <span class="knob-ferrule"><span class="knob-cap"></span></span>
+                                    <span class="knob-label">Male</span>
+                                </button>
+                                <button class="brass-knob" id="stop-female" data-stop="female" type="button" aria-pressed="false" title="Upper Octave Coupler (+12)">
+                                    <span class="knob-ferrule"><span class="knob-cap"></span></span>
+                                    <span class="knob-label">Coupler</span>
+                                </button>
+                                <button class="brass-knob" id="stop-chorus" data-stop="chorus" type="button" aria-pressed="false" title="Double-Reed Jori Shimmer">
+                                    <span class="knob-ferrule"><span class="knob-cap"></span></span>
+                                    <span class="knob-label">Jori</span>
+                                </button>
+                                <button class="brass-knob" id="stop-click" data-stop="keyClick" type="button" aria-pressed="false" title="Wooden Keybed Action">
+                                    <span class="knob-ferrule"><span class="knob-cap"></span></span>
+                                    <span class="knob-label">Action</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="jali-sep" aria-hidden="true"></div>
+
+                        <div class="stops-cluster">
+                            <span class="bay-label">SUR DRONES</span>
+                            <div class="knobs-row">
+                                <button class="brass-knob drone-knob" data-drone="cs" type="button" aria-pressed="false" title="C# (Kali 1) Reed Drone">
+                                    <span class="knob-ferrule"><span class="knob-cap"></span></span>
+                                    <span class="knob-label">C# Sur</span>
+                                </button>
+                                <button class="brass-knob drone-knob" data-drone="ds" type="button" aria-pressed="false" title="D# (Kali 2) Reed Drone">
+                                    <span class="knob-ferrule"><span class="knob-cap"></span></span>
+                                    <span class="knob-label">D# Sur</span>
+                                </button>
+                                <button class="brass-knob drone-knob" data-drone="gs" type="button" aria-pressed="false" title="G# (Kali 4) Reed Drone">
+                                    <span class="knob-ferrule"><span class="knob-cap"></span></span>
+                                    <span class="knob-label">G# Sur</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Bay 3: Recessed Amber Instrument Meter -->
+                <section class="meter-bay" aria-label="Pitch and Harmonic Meter">
+                    <div class="meter-top">
+                        <div class="swara-jewel" id="current-indian-note" aria-live="polite">-</div>
+                        <div class="meter-meta">
+                            <div class="western-line">
+                                <span id="current-western-note">Ready</span>
+                                <span class="freq-pill" id="current-freq-readout">--- Hz</span>
+                            </div>
+                            <div class="chord-line" id="chord-readout">Play keys, glide mouse, or connect MIDI</div>
+                        </div>
+                    </div>
+                    <div class="visualizer-wrap" aria-hidden="true">
+                        <canvas id="spectrum-canvas" width="380" height="44"></canvas>
+                    </div>
+                    <div class="meter-footer">
+                        <span class="calibration-pill" id="calibration-pill">Signature Reed • A4 440Hz • 12-TET</span>
+                        <span class="status-text" id="status-message">Initializing...</span>
+                    </div>
+                    <div class="loading-bar-wrap" id="loading-bar-wrap">
+                        <div class="loading-bar-fill" id="loading-bar-fill"></div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Signature Velvet Felt Rail + 39-Key Pro Keybed -->
+            <div class="keybed-assembly">
+                <div class="crimson-felt-rail" aria-hidden="true"></div>
+                <div class="keyboard-viewport">
+                    <div class="keyboard" id="keyboard" role="application" aria-label="39-Key Harmonium Keyboard"></div>
+                </div>
+            </div>
+
+            <div class="keybed-caption">
+                <span><strong>QWERTY:</strong> <code>S–W</code> Mandra &bull; <code>E–P</code> Madhya &bull; <code>-–;</code> Taar</span>
+                <span><strong>Glissando:</strong> Click &amp; sweep keys &bull; <strong>Manual Bellows:</strong> Hold <code>Space</code></span>
+            </div>
+        </main>
+
+        <!-- Asymmetric Modular Companion Console -->
+        <section class="companion-rack" aria-label="Raga, Rhythm and Recording Console">
+            <!-- Module 1: Parchment-Inlaid Raga Scroll & Chord Bank -->
+            <article class="rack-module raga-module">
+                <div class="module-head">
+                    <div class="head-title">
+                        <span class="module-eyebrow">MELODY &amp; THEORY</span>
+                        <h2>Raga Manuscript</h2>
+                    </div>
+                    <button id="btn-play-raga" class="btn small primary" type="button">▶ Play Aroha–Avroha</button>
+                </div>
+
+                <select id="raga-select" aria-label="Select Raga or Thaat"></select>
+
+                <div class="parchment-slate" id="raga-info-box">
+                    <div class="raga-meta-row">
+                        <span class="tag" id="raga-thaat">Free Play</span>
+                        <span class="tag" id="raga-time">Anytime</span>
+                        <span class="tag gold" id="raga-vadi">Vadi: Sa</span>
+                    </div>
+                    <p class="raga-desc" id="raga-mood">All 12 shuddha, komal &amp; tivra notes active.</p>
+                    <div class="raga-sequence">
+                        <div><span>Aroha</span> <strong id="raga-aroha-text">-</strong></div>
+                        <div><span>Avroha</span> <strong id="raga-avroha-text">-</strong></div>
+                    </div>
+                </div>
+
+                <div class="chord-pads">
+                    <span class="pads-label">Tonic Chord Switches</span>
+                    <div class="pads-grid">
+                        <button class="pad-btn" data-intervals="0,4,7" type="button">Sa Major</button>
+                        <button class="pad-btn" data-intervals="0,3,7" type="button">Sa Minor</button>
+                        <button class="pad-btn" data-intervals="0,7,12" type="button">Sa–Pa</button>
+                        <button class="pad-btn" data-intervals="5,9,12" type="button">Ma Maj</button>
+                        <button class="pad-btn" data-intervals="7,11,14" type="button">Pa Maj</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Module 2: Digital Lehra & Tanpura Riyaz Unit -->
+            <article class="rack-module lehra-module">
+                <div class="module-head">
+                    <div class="head-title">
+                        <span class="module-eyebrow">RHYTHM &amp; SHRUTI</span>
+                        <h2>Tabla &amp; Tanpura</h2>
+                    </div>
+                    <div class="tanpura-toggle-row">
+                        <select id="tanpura-second" title="Tanpura 1st String Tuning" aria-label="Tanpura Tuning">
+                            <option value="7" selected>Pa–Sa (Acoustic)</option>
+                            <option value="5">Ma–Sa (Jawari)</option>
+                            <option value="11">Ni–Sa (Jawari)</option>
+                        </select>
+                        <button id="btn-tanpura" class="btn small outline" type="button" aria-pressed="false">Tanpura: OFF</button>
+                    </div>
+                </div>
+
+                <div class="lehra-controls">
+                    <select id="taal-select" aria-label="Select Tabla Taal"></select>
+                    <div class="tempo-readout-row">
+                        <div class="bpm-box">
+                            <span class="bpm-digits" id="bpm-val">110</span>
+                            <span class="bpm-unit">BPM</span>
+                        </div>
+                        <input type="range" id="bpm-slider" min="40" max="240" value="110" aria-label="Tabla Tempo BPM">
+                        <button id="btn-tabla-toggle" class="btn small primary" type="button">▶ Start Tabla</button>
+                    </div>
+                </div>
+
+                <div class="matra-grid" id="matra-grid" aria-label="Taal Matra Grid"></div>
+            </article>
+
+            <!-- Module 3: Brushed-Bronze Tape Deck & Channel Strip -->
+            <article class="rack-module tape-module">
+                <div class="module-head">
+                    <div class="head-title">
+                        <span class="module-eyebrow">STEM MIX &amp; TAPE</span>
+                        <h2>Studio Deck</h2>
+                    </div>
+                    <div class="recording-badge hidden" id="recording-status" role="status">
+                        <span class="pulse-dot"></span> <span id="recording-time">00:00</span>
+                    </div>
+                </div>
+
+                <div class="fader-bank">
+                    <div class="slider-item">
+                        <label for="vol-master">Master <span id="vol-master-val">85%</span></label>
+                        <input type="range" id="vol-master" min="0" max="100" value="85">
+                    </div>
+                    <div class="slider-item">
+                        <label for="vol-reverb">Room Air <span id="vol-reverb-val">6%</span></label>
+                        <input type="range" id="vol-reverb" min="0" max="80" value="6">
+                    </div>
+                    <div class="slider-item">
+                        <label for="vol-tanpura">Tanpura <span id="vol-tanpura-val">34%</span></label>
+                        <input type="range" id="vol-tanpura" min="0" max="100" value="34">
+                    </div>
+                    <div class="slider-item">
+                        <label for="vol-tabla">Tabla <span id="vol-tabla-val">55%</span></label>
+                        <input type="range" id="vol-tabla" min="0" max="100" value="55">
+                    </div>
+                </div>
+
+                <!-- Recording Stem Option: Include or Exclude Tabla -->
+                <label class="stem-toggle" for="chk-record-tabla">
+                    <input type="checkbox" id="chk-record-tabla" checked>
+                    <span class="stem-switch" aria-hidden="true"></span>
+                    <span class="stem-text">
+                        <strong>Include Tabla in Recording</strong>
+                        <small id="record-tabla-hint">Tabla captured into .WAV mix</small>
+                    </span>
+                </label>
+
+                <div class="recorder-actions">
+                    <div class="btn-row">
+                        <button id="btn-record-instrument" class="btn primary" type="button">● Record Audio</button>
+                        <button id="btn-record-mic" class="btn outline" type="button">🎙 + Mic</button>
+                        <button id="btn-stop-record" class="btn danger hidden" type="button">■ Stop Rec</button>
+                    </div>
+                    <div class="btn-row">
+                        <button id="btn-play" class="btn" type="button" disabled>▶ Replay</button>
+                        <button id="btn-stop" class="btn" type="button" disabled>■ Stop</button>
+                        <button id="btn-download-wav" class="btn brass-outline" type="button" disabled>⬇ Save .WAV</button>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <footer class="studio-footer">
+            <span><strong>WebHarmonium Studio</strong> &mdash; Virtual Indian Harmonium, Tabla &amp; Tanpura</span>
+            <span>Local Web Audio DSP &bull; Lossless 16-Bit Stereo WAV &bull; Web MIDI Plug &amp; Play</span>
+        </footer>
+    </div>
+
+    <!-- Voicing, Tone EQ & Calibration Modal -->
+    <div id="calibration-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="cal-modal-title">
+        <div class="modal-content wide">
+            <div class="modal-header">
+                <h2 id="cal-modal-title">Reed Voicing, Tone EQ &amp; Calibration</h2>
+                <button id="btn-close-calibration" class="btn small" type="button" aria-label="Close modal">✕</button>
+            </div>
+            <p class="modal-sub">
+                Shape reed character, concert reference pitch, temperament, and 3-band harmonic EQ.
+            </p>
+
+            <div class="cal-section-label">Voicing &amp; Pitch Calibration</div>
+            <div class="cal-grid">
+                <div class="cal-item full">
+                    <label for="cal-bank-select">Harmonium Reed Voicing</label>
+                    <select id="cal-bank-select">
+                        <option value="multi_indian" selected>Signature Concert Reed — Rich Brass &amp; Wood Harmonics</option>
+                        <option value="single_indian">Classic Studio Reed — Uniform Single-Reed Clarity</option>
+                        <option value="studio_39">Soft Acoustic Reed — Mellow Traditional Tone</option>
+                    </select>
+                </div>
+                <div class="cal-item">
+                    <label for="cal-a4-select">Concert Pitch</label>
+                    <select id="cal-a4-select">
+                        <option value="a440" selected>Standard (A4 = 440 Hz)</option>
+                        <option value="a442">Stage Bright (A4 = 442 Hz)</option>
+                        <option value="a432">Meditative Warm (A4 = 432 Hz)</option>
+                        <option value="original">Natural Uncorrected Reeds</option>
+                    </select>
+                </div>
+                <div class="cal-item">
+                    <label for="cal-temperament-select">Scale Temperament</label>
+                    <select id="cal-temperament-select">
+                        <option value="equal" selected>12-TET Equal Temperament</option>
+                        <option value="just">22-Shruti Just Intonation</option>
+                    </select>
+                </div>
+                <div class="cal-item full">
+                    <label for="cal-finetune">Fine Pitch Offset: <strong id="cal-finetune-val">0 cents</strong></label>
+                    <div class="range-with-reset">
+                        <input type="range" id="cal-finetune" min="-50" max="50" value="0">
+                        <button id="btn-reset-finetune" class="btn small" type="button">Reset</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cal-divider"></div>
+            <div class="cal-section-label">Response &amp; 3-Band Tone EQ</div>
+            <div class="cal-grid">
+                <div class="cal-item">
+                    <label for="cal-attack">Key Attack: <strong id="cal-attack-val">2 ms</strong></label>
+                    <input type="range" id="cal-attack" min="0" max="80" value="2">
+                </div>
+                <div class="cal-item">
+                    <label for="cal-release">Key Release: <strong id="cal-release-val">40 ms</strong></label>
+                    <input type="range" id="cal-release" min="10" max="300" value="40">
+                </div>
+                <div class="cal-item">
+                    <label for="cal-eq-low">Body Warmth (200 Hz): <strong id="cal-eq-low-val">+1 dB</strong></label>
+                    <input type="range" id="cal-eq-low" min="-12" max="12" step="0.5" value="1">
+                </div>
+                <div class="cal-item">
+                    <label for="cal-eq-mid">Reed Presence (1 kHz): <strong id="cal-eq-mid-val">+2 dB</strong></label>
+                    <input type="range" id="cal-eq-mid" min="-12" max="12" step="0.5" value="2">
+                </div>
+                <div class="cal-item">
+                    <label for="cal-eq-high">Treble Air (3.5 kHz): <strong id="cal-eq-high-val">0 dB</strong></label>
+                    <input type="range" id="cal-eq-high" min="-12" max="12" step="0.5" value="0">
+                </div>
+                <div class="cal-item cal-align-end">
+                    <button id="btn-reset-tone" class="btn small outline" type="button">Reset Tone &amp; Response</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mic Permission Modal -->
+    <div id="mic-permission-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="mic-modal-title">
+        <div class="modal-content">
+            <h2 id="mic-modal-title">Microphone Access Required</h2>
+            <p class="modal-sub" style="margin-top: 8px;">To layer your vocals into the harmonium and tanpura mix, please grant microphone access.</p>
+            <div class="modal-actions">
+                <button id="btn-cancel-mic" class="btn outline" type="button">Cancel</button>
+                <button id="btn-allow-mic" class="btn primary" type="button">Allow Microphone</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/config.js"></script>
+    <script src="js/audio-engine.js"></script>
+    <script src="js/tabla-engine.js"></script>
+    <script src="js/keyboard-mapping.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/recording.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
